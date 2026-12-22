@@ -1,0 +1,61 @@
+{
+  "items" : [
+    {
+      "build" : "208",
+      "channel" : "stable",
+      "downloadURL" : "https://github.com/danknasty/pig-updates/releases/download/v2.0.0-208/Pig-2.0.0.pkg",
+      "ed25519SignatureBase64" : "CJXDxewkHeKi8xK8Rm2L8qUeUesA8aKcBnRwxuuGEY+Z9DKOKBiAayZexFYcfXxkO67GbSepF90TS+h49ChsAA==",
+      "highlights" : [
+        "Pig requires macOS 26 or later on Apple silicon and a working Secure Enclave to create a new vault.",
+        "The signed installer package includes the command line tool, background services, extensions and scanning library.",
+        "Automatic update checks begin after setup. You can also choose Check for Updates from the Pig menu.",
+        "Pig verifies each update before asking for administrator approval, keeps your settings and reopens the verified app.",
+        "If macOS keeps the previous network extension running, choose Update extension in Pig to finish. The command line tool checks the active build too.",
+        "Setup waits for both background services before turning on network filtering. Review any connection prompts for GitHub downloads."
+      ],
+      "publishedAt" : "2026-12-22T18:42:49Z",
+      "requirements" : {
+        "architecture" : "arm64",
+        "files" : {
+          "Contents/CodeResources" : "0c8c029c0dba74e2eef796505bcf6f1375dd0b405679f745faea7d7053ca6955",
+          "Contents/Frameworks/libyara_x_capi.1.dylib" : "7ecb0056981d315d1192d7c9e222ee02d2126475ff64f76cb8c34e6298a54343",
+          "Contents/Helpers/Install Pig.app/Contents/CodeResources" : "9dd173926c1492839cef05e5211d826330bc45764943a7df012e5eee0fd5b68c",
+          "Contents/Helpers/Install Pig.app/Contents/Info.plist" : "6ae67c30e0355c03f4eb2834cb5efec8e781c9f1bb87bdfa05213622ea07fe90",
+          "Contents/Helpers/Install Pig.app/Contents/MacOS/PigInstaller" : "c5b3786d101c6c3b2c810c0ab6121aa9709628dff64dc7baae88a123a2a4ece4",
+          "Contents/Helpers/Install Pig.app/Contents/Resources/InstallPig.icns" : "1515580b2e7f9c5902f4354ff88a108f7a6a8b50da4ec108b9353ca9916b7fa2",
+          "Contents/Helpers/Install Pig.app/Contents/_CodeSignature/CodeResources" : "7633a6b3622db5ccb6819e4eca6f42549fc7081905ce6190941f09a5643184fb",
+          "Contents/Info.plist" : "c6a0bdfb0ae25805e90df3405864185de29a51537974fa96cfcd150faeceaddb",
+          "Contents/Library/HelperTools/pig-broker" : "5f829d7b49ab84092af201e6db951163975644d99aa30d4e61d38a5d70f8ea41",
+          "Contents/Library/HelperTools/pig-scanner-service" : "ba8d2635a101e10d3b007dbe2555211172005923b03182032f42c3f52793fa27",
+          "Contents/Library/HelperTools/pigd" : "10bdafc82171961e3e1061c25bd0b36a22975f65690ec27d3bd72c4108056eb5",
+          "Contents/Library/LaunchAgents/com.pig.broker.plist" : "a9a3b4427806a541248cddd75d88c20ff0f53da9f7f33f51b93ef21aa3db2618",
+          "Contents/Library/LaunchDaemons/com.pig.daemon.plist" : "6757f45274a3479991b4d05d2ebc30f872cf5c8be35f291223db875592ff0f5f",
+          "Contents/Library/SystemExtensions/com.danknasty.pig.network-extension.systemextension/Contents/Info.plist" : "c26d748887cb2d5ee068b02558f87f4f8803e94936faccf2a3053c7060df2886",
+          "Contents/Library/SystemExtensions/com.danknasty.pig.network-extension.systemextension/Contents/MacOS/com.danknasty.pig.network-extension" : "51d2251ce6fbe3b3675911935491971dd4d881f7ec013fd85f8ead874a2093ff",
+          "Contents/Library/SystemExtensions/com.danknasty.pig.network-extension.systemextension/Contents/_CodeSignature/CodeResources" : "925b69f04a96a0bf850845d25083cf9fb72efaea49696ad89d2b80c3644667dc",
+          "Contents/Library/SystemExtensions/com.danknasty.pig.network-extension.systemextension/Contents/embedded.provisionprofile" : "fa5bb6231aa35cfd73710ff30cfa59f9f627fca4ad0b3d4a0d927af364e21206",
+          "Contents/MacOS/Pig" : "45fba80e8433dac20c796759ec1892221d0ca1d873e140921e60d55647c7a303",
+          "Contents/PkgInfo" : "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+          "Contents/PlugIns/PigFileProviderAppExtension.appex/Contents/Info.plist" : "4c2ead24c9ba6051d52a0484cd36a236355426694d4aaf6c05bc214a132c9457",
+          "Contents/PlugIns/PigFileProviderAppExtension.appex/Contents/MacOS/PigFileProviderAppExtension" : "dc8295b3ca9dae8336906bd8de32bdedb0c28c4774db5da3f8172e77d84fac6e",
+          "Contents/PlugIns/PigFileProviderAppExtension.appex/Contents/_CodeSignature/CodeResources" : "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+          "Contents/Resources/Fonts/Inter-OFL-LICENSE.txt" : "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+          "Contents/Resources/Fonts/InterVariable.ttf" : "4989b125924991b90d05b2d16e0e388c48f7d5bb8b30539bbf9c755278d0ccaf",
+          "Contents/Resources/YARA-X-LICENSE.txt" : "fdf05444c9178e662fa28810d94a1fa6ec32d7be798241c98094213317265880",
+          "Contents/SharedSupport/bin/pig" : "814e2995e816748974527a57cb2162a40cacdbfb49937ca0db96ef3143f6a886",
+          "Contents/SharedSupport/bin/pig-test-harness" : "8e96abfaf26d4229e64815b2c68fca36085c1e9d9e1b0d097a613c3ffe7694b0",
+          "Contents/XPCServices/PigScannerXPCService.xpc/Contents/Info.plist" : "856088ddc2a50683124ebab7ccf380e320a0b37cd73dcfb453ae44421da2e140",
+          "Contents/XPCServices/PigScannerXPCService.xpc/Contents/MacOS/PigScannerXPCService" : "ac5165cab2d21f20c449fe6fc90e4515dde50e37779157c689a3f1b8bfc91a0f",
+          "Contents/XPCServices/PigScannerXPCService.xpc/Contents/_CodeSignature/CodeResources" : "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+          "Contents/_CodeSignature/CodeResources" : "f3ac0f2e68678943ccdb1635b2e008e474d7a08354daed2698e188e7e126087c",
+          "Contents/embedded.provisionprofile" : "14a8e465671466f2171884dc5e56d586c748e6624315fe93254c1a300e3ec4ca"
+        },
+        "format" : 1,
+        "minimumMacOS" : "26.0",
+        "packageBytes" : 83690054
+      },
+      "sha256" : "4b3266d5cb1748abb158caf9e20ce95994c6cc1c55696fd4e651897ecda5820d",
+      "version" : "2.0.0"
+    }
+  ]
+}
